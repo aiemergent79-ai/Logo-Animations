@@ -1,0 +1,227 @@
+You are a senior full-stack React.js developer and UI/UX designer.
+
+Build a complete responsive web application for a clinic named **Ali Hajvery Homeopathic Clinic** using **React.js (JavaScript, NOT TypeScript)** and **Firebase**.
+
+---
+
+## 🔧 Tech Stack
+
+* React.js (JavaScript)
+* Tailwind CSS
+* Firebase (Authentication, Firestore, Storage)
+* Framer Motion (for animations)
+* React Router DOM
+
+---
+
+## 🎨 Design Requirements
+
+* Theme: Green and White
+
+  * Primary Color: #16a34a
+  * Secondary: #ffffff
+* Clean medical UI
+* Modern, minimal, professional design
+* Fully responsive (mobile, tablet, desktop)
+* Smooth animations using Framer Motion:
+
+  * Fade-in sections
+  * Page transitions
+  * Hover effects
+  * Scroll animations
+
+---
+
+## 🔐 Authentication
+
+* Only Admin Login (No user signup)
+* Firebase Email/Password Authentication
+* Admin credentials stored securely
+* Protected routes for dashboard
+
+---
+
+## 🌐 Public Pages
+
+### 1. Home Page
+
+* Hero section (clinic intro + CTA)
+* About preview
+* Services section
+* Testimonials section
+* Contact preview
+* Footer
+
+### 2. About Page
+
+* Clinic details
+* Doctor introduction (Muhammad Adeel)
+
+### 3. Services Page
+
+* Homeopathic treatments
+* Consultation services
+
+### 4. Contact Page
+
+* Contact form (store in Firebase)
+* Email: [Adeelakram71092@gmail.com](mailto:Adeelakram71092@gmail.com)
+
+---
+
+## 🧑‍💻 Admin Dashboard
+
+Create a secure dashboard with sidebar navigation.
+
+### Modules:
+
+### 1. Dashboard Overview
+
+* Stats cards:
+
+  * Total Patients
+  * Appointments
+  * Revenue
+  * Medicines stock
+
+---
+
+### 2. Patient Management (CRUD)
+
+Fields:
+
+* Name
+* Age
+* Gender
+* Contact
+* Case History
+* Prescription notes
+
+---
+
+### 3. Appointment Management
+
+* Add appointment
+* View list
+* Status (Pending / Completed)
+
+---
+
+### 4. Prescription System
+
+* Add prescription
+* Link to patient
+* Store history
+
+---
+
+### 5. Billing System
+
+* Add payment
+* Payment methods:
+
+  * Cash
+  * Bank Transfer
+  * JazzCash / EasyPaisa
+* Store transaction history
+
+---
+
+### 6. Inventory Management
+
+* Add medicine
+* Track:
+
+  * Medicine Name
+  * Quantity
+  * Potency
+* Show low stock warning
+
+---
+
+## 🔥 Firebase Structure
+
+Collections:
+
+* users (admin)
+* patients
+* appointments
+* prescriptions
+* billing
+* inventory
+* contactMessages
+
+---
+
+## ⚙️ Functional Requirements
+
+* CRUD operations using Firestore
+* Real-time updates
+* Form validation
+* Loading states
+* Error handling
+
+---
+
+## 📁 Project Structure
+
+Create a clean folder structure:
+
+* /src
+
+  * /components
+  * /pages
+  * /dashboard
+  * /services (Firebase functions)
+  * /hooks
+  * /context
+  * /routes
+  * /assets
+
+---
+
+## 📦 Dependencies
+
+Install:
+
+* react-router-dom
+* firebase
+* tailwindcss
+* framer-motion
+* react-icons
+
+---
+
+## 🚀 Setup Instructions
+
+Also generate a README file with:
+
+* npm install
+* npm run dev / npm start
+* Firebase config setup instructions
+
+---
+
+## ⚡ Important Instructions
+
+* Do NOT use TypeScript
+* Use reusable components
+* Keep UI clean and modern
+* Ensure mobile responsiveness
+* Do NOT break existing structure if regenerating
+* Write clean, readable code
+
+---
+
+## 🎯 Goal
+
+Deliver a production-ready clinic management system with:
+
+* Beautiful UI
+* Smooth UX
+* Fully functional Firebase backend
+* Admin-controlled system
+
+---
+
+Generate complete working code.
